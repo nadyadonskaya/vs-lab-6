@@ -1,7 +1,7 @@
 ![Логотип Google](https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png)
 
 [Мой репозиторий](https://github.com/nadyadonskaya/vs-lab-6.git).
-Мой репозиторий. Для клонирования репозитория нужно выполнить команду `git clone`.
+Для клонирования репозитория нужно выполнить команду `git clone`.
 
 | ФИО | Группа | Аудитория |
 | --- | --- | --- |
