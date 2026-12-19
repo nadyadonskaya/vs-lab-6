@@ -9,10 +9,10 @@
 | Иванов Иван Иванович | отчислен из-за пропусков | 430 |
 
 ```cpp
-{#include <iostream>
+#include <iostream>
 
 int main(int argc, char *argv) {
     std::cout << "Hello, Nadezhda Eduardovna Donskaya!" << std::endl;
     return 0;
 }
-```cpp
+
